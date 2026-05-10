@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "582907666297",
+    "project_id": "ohho-foods",
+    "storage_bucket": "ohho-foods.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:582907666297:android:45ea346344f09fd4c599a8",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALALU7f1BICIUdGQck_x8gVmOOHO2nJAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
